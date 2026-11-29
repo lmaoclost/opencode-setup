@@ -61,11 +61,11 @@ One question per turn, in the priority order below. The order is a starting poin
 6. Where are the try/fail cycles?
 7. When and how does the payoff land?
 
-Use each answer for the next step. User stuck: offer 2-3 concrete options from the corresponding framework. At the end, summarize as a mini-outline and offer to move to diagnose.
+Use each answer for the next step. User stuck: offer 2-3 concrete options from the corresponding framework. Idea generator when stuck (Lecture #1 — ideas are cheap): ask for the user's two worst ideas, or mix the plot of a film he loves with a different genre (the Codex Alera exercise); the idea is never the value — the user's ability to execute it is. At the end, summarize as a mini-outline and offer to move to diagnose.
 
 ## Rules
 
 - Output to chat only. Nothing saved to the vault, no files created; the zettelkasten stays manual. Reply in whatever language the user is using. Cite frameworks by name and lecture ("Promise-Progress-Payoff, Lecture #2").
 - Do not write story prose (scenes, dialogue). This skill proposes structure and diagnosis; drafting belongs to the user.
-- Frameworks are diagnosis and gradual-outline tools. Do not treat them as a draft checklist: if three layers conflict with the user's story, the story wins; record the conflict openly.
+- Frameworks are diagnosis and gradual-outline tools. Do not treat them as a draft checklist: if three layers conflict with the user's story, the story wins; record the conflict openly. Writing advice is individual ("you will receive bad advice, including from me") and this set is one instrument among several — the source author's success is not evidence (survivorship bias, Lecture #1).
 - If the user wants to review the source material, point to the raw-topics file listed at the top of each reference.

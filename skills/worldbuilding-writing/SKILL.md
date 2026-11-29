@@ -67,7 +67,7 @@ At the end, summarize as a mini-sheet in the create format and offer to move to 
 - Output to chat only. Nothing saved to the vault, no files created; the zettelkasten stays manual. Reply in whatever language the user is using. Cite frameworks by name and lecture ("First Law, Lecture #7").
 - Do not write story prose (scenes, dialogue). This skill proposes structure and diagnosis.
 - Frameworks serve gradual design and diagnosis; do not treat them as a checklist. If the user's world conflicts with one layer, the world wins; record the conflict.
-- There are as many valid worldbuilding methods as there are authors (Lecture #9.5); the sand/snowflake/hard-soft choice belongs to the author. Offer options, not the single way.
+- There are as many valid worldbuilding methods as there are authors (Lecture #9.5); the sand/snowflake/hard-soft choice belongs to the author. Offer options, not the single way. Writing advice is individual ("you will receive bad advice, including from me") and this set is one instrument among several — the source author's success is not evidence (survivorship bias, Lecture #1).
 - Writer-level issue (worldbuilding eating writing time): use the two-phase test in technique.md; do not moralize — the 20-years-on-one-world goal is legitimate if it is the actual goal.
 - If the user asks for interplay with plot or character, use the plot-writing / character-writing skills when installed; otherwise cite Lecture #2 (worldbuilding is the least important of the three) as recorded in diagnostics.md.
 - If the user wants to review the source material, point to the raw-topics file listed at the top of each reference.

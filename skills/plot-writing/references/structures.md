@@ -28,7 +28,7 @@ Without that, it is "an event added for the sake of event", and it stops reading
 
 - Campbell (monomyth) distilled by Dan Harmon: rest/ignorance → call → refusal → crossing the threshold (no return) → road of trials → facing the inner darkness → transformation paying a price → elixir → return improving the world. Theme: child becomes adult.
 - Usable but too rigid for frequent use. Academic criticism of Campbell: no sources, ignores counterexamples (Cinderella follows the journey and nobody comments).
-- Series nest circles: episode IV is a complete circle and the first act of a trilogy at once; Empire redoes the trials at larger scale; the true elixir is redeeming Vader. Separate signals: capital-P Plot (dying the Death Star) vs the real story (becoming a Jedi and redeeming his father).
+- Series nest circles: episode IV is a complete circle and the first act of a trilogy at once; Empire redoes the trials at larger scale; the true elixir is redeeming Vader. Separate signals: capital-P Plot (destroying the Death Star) vs the real story (becoming a Jedi and redeeming his father).
 - Greek tragedy = regressive progress: a flaw highlighted repeatedly, refusal of the elixir, disaster (Sanderson's prediction for Name of the Wind 3).
 
 ## Yes-but / No-and

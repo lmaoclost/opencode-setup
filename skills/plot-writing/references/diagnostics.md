@@ -45,6 +45,7 @@ Fix: cut it, or assign one of the three functions.
 
 - Any element kicks out the majority of readers with a question the story does not answer?
 - Most trip at the same point → address it. Isolated case, answerable in one sentence → ignore. Intermediate tool: "hang a lantern on it".
+- Reading the feedback (Lecture #11.5): beta readers (the market) reliably report *that* something feels wrong and usually get the *why* wrong — "add an action scene" when the real cause is broken promises or a tangent. Treat beta reports as symptoms to route back through this checklist (item 1 in particular); the fix comes from the framework, not from the beta. Alpha readers (industry insiders) are the ones who may legitimately propose what to change.
 
 ## 8. Flaw / handicap / challenge mixed up (risk, Lecture #3)
 
