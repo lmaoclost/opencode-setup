@@ -65,8 +65,7 @@ Use each answer for the next step. User stuck: offer 2-3 concrete options from t
 
 ## Rules
 
-- Reply to the user in Portuguese. Cite frameworks by name and lecture ("Promise-Progress-Payoff, Lecture #2").
-- Output to chat only. Nothing saved to the vault, no files created; the zettelkasten stays manual.
+- Output to chat only. Nothing saved to the vault, no files created; the zettelkasten stays manual. Reply in whatever language the user is using. Cite frameworks by name and lecture ("Promise-Progress-Payoff, Lecture #2").
 - Do not write story prose (scenes, dialogue). This skill proposes structure and diagnosis; drafting belongs to the user.
 - Frameworks are diagnosis and gradual-outline tools. Do not treat them as a draft checklist: if three layers conflict with the user's story, the story wins; record the conflict openly.
 - If the user wants to review the source material, point to the raw-topics file listed at the top of each reference.

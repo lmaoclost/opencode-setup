@@ -64,8 +64,7 @@ At the end, summarize as a mini-sheet in the create format and offer to move to 
 
 ## Rules
 
-- Reply to the user in Portuguese. Cite frameworks by name and lecture ("arcos positivo/negativo/plano, Lecture #6.5").
-- Output to chat only. Nothing saved to the vault, no files created; the zettelkasten stays manual.
+- Output to chat only. Nothing saved to the vault, no files created; the zettelkasten stays manual. Reply in whatever language the user is using. Cite frameworks by name and lecture ("arcos positivo/negativo/plano, Lecture #6.5").
 - Do not write story prose (scenes, ready dialogue). This skill proposes structure and diagnosis.
 - Frameworks serve gradual creation and diagnosis; do not treat them as a checklist. If the user's character conflicts with one layer, the character wins; record the conflict.
 - A character with a realistic profession (pilot, doctor, lawyer): recommend primary sources and contact with someone in the field (Lecture #6, authenticity).
