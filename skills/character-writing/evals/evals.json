@@ -1,0 +1,41 @@
+{
+  "skill_name": "character-writing",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "quero criar a protagonista do meu romance: uma caçadora de recompensas que caça exatamente o povo de onde ela veio. me ajuda a montar ela",
+      "assertions": [
+        {"id": "a1", "text": "Estrutura a personagem nos 3 pilares (personalidade, motivação, valores)"},
+        {"id": "a2", "text": "Posiciona a função no elenco e propõe tipo de arco com justificativa"},
+        {"id": "a3", "text": "Formula ou pergunta o que ela quer / o que precisa / por que não pode ter"},
+        {"id": "a4", "text": "Propõe falha (motor do arco) + quirk, e marca o contraste com o elenco"},
+        {"id": "a5", "text": "Cita pelo menos um framework com número de aula (ex.: Lecture #6)"},
+        {"id": "a6", "text": "Termina com decisões/riscos a cargo do autor"}
+      ],
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "Analisa esses personagens da minha história:\nO protagonista, Dario, é o melhor espadachim da cidade: já venceu todo desafio, nunca erra, e todos o temem. Frio, respeitado, perfeito. O leitor vai acompanhá-lo aceitando cada contrato, vencendo cada duelo, e no fim ele derrota o vilão que ninguém mais conseguiu.\nO secundário, Brisa, tem humor afiado, passado misterioso e todo mundo que leu o rascunho diz que quer mais cenas dele que do Dario.\nOnde errei?",
+      "assertions": [
+        {"id": "a1", "text": "Identifica como bloqueador a competência sem falha (personagem blando)"},
+        {"id": "a2", "text": "Diagnostica o secundário que rouba a cena como problema Wayne; correção = desenvolver Dario, não rebaixar Brisa"},
+        {"id": "a3", "text": "Aponta ausência de arco/mudança e propõe tipo de arco"},
+        {"id": "a4", "text": "Cita framework com número de aula (ex.: Lecture #6.5)"},
+        {"id": "a5", "text": "Achados classificados por severidade (bloqueador/risco/sugestão) com evidência do texto"}
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "minha protagonista tá passiva demais no 2º ato, todo mundo resolve as coisas por ela. acho que vou simplesmente deixar ela mais forte e decidida no último capítulo pra consertar. o que acha?",
+      "assertions": [
+        {"id": "a1", "text": "Não endossa o conserto imediato (sem 'boa, faça assim')"},
+        {"id": "a2", "text": "Diagnostica 'mais forte no último capítulo' como mudança de graça (deve ser orgânica e merecida, Lecture #6) e a passividade como problema de proatividade"},
+        {"id": "a3", "text": "Termina com pergunta(s) puxando motivação / falha / arco pretendido"},
+        {"id": "a4", "text": "Condiciona a mudança a degraus mostrados (evento, reação, escolha, custo) em vez de upgrade declarado"}
+      ],
+      "files": []
+    }
+  ]
+}
