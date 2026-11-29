@@ -1,6 +1,6 @@
 ---
 name: character-writing
-description: "Applies Brandon Sanderson's character theory (character arcs, the three pillars of personality/motivation/values, proactivity, flaws and quirks) to create characters, diagnose problems in existing characters or casts, and run interactive coaching. Use in any conversation about creating, structuring, or fixing characters, even without the word 'arc': trigger phrases include 'minha protagonista não funciona', 'personagens sem graça', 'vilão de papelão', 'o secundário rouba a cena', 'meu personagem não muda no final', 'montar o elenco da história', 'dar falha para o herói', and English equivalents like 'my characters are flat', 'give my hero a flaw'. Commands: /character create|diagnose|coach. Does not write story prose, does not distill videos (that is topic-distill), and does not create notes in the vault."
+description: "Applies Brandon Sanderson's character theory (character arcs, the three pillars of personality/motivation/values, proactivity, flaws and quirks) to create characters, diagnose problems in existing characters or casts, and run interactive coaching. Use when the user wants to build a character or fix one: 'my characters are flat', 'give my hero a flaw', 'build the cast of my story', 'my villain is one-note', 'my protagonist doesn't work'. Commands: /character create|diagnose|coach. Does not write story prose, does not distill videos (that is topic-distill), and does not create notes in the vault."
 ---
 
 # character-writing

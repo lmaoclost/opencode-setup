@@ -1,6 +1,6 @@
 ---
 name: plot-writing
-description: "Applies Brandon Sanderson's plot theory (Promise-Progress-Payoff, story structures, plot archetypes) to generate outlines, diagnose existing stories, and run interactive coaching. Use in any conversation about planning, structure, or plot problems, even when the user never says 'plot': trigger phrases include 'me ajude a escrever um romance/fantasia/conto', 'estruturar minha história', 'travei no meio da história', 'a parte 2 não anda', 'minha história está chata', 'capítulo não funciona', 'review de enredo', and English equivalents like 'structure my story', 'the middle sags', 'my story stalls'. Direct commands: /plot outline|diagnose|coach. Does not write story prose, does not distill videos (that is topic-distill), and does not create notes in the vault."
+description: "Applies Brandon Sanderson's plot theory (Promise-Progress-Payoff, story structures, plot archetypes) to generate outlines, diagnose existing stories, and run interactive coaching. Use when the user wants to plan, structure, or fix a story's plot: 'structure my story', 'the middle sags', 'my story stalls', 'plan my novel', 'help me write a fantasy', 'why doesn't my story hold attention'. Direct commands: /plot outline|diagnose|coach. Does not write story prose, does not distill videos (that is topic-distill), and does not create notes in the vault."
 ---
 
 # plot-writing
