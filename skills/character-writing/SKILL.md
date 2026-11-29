@@ -1,73 +1,73 @@
 ---
 name: character-writing
-description: "Aplica a teoria de personagem de Brandon Sanderson (arcos de personagem, 3 pilares personalidade/motivação/valores, proatividade, falhas e quirks) para criar personagens, diagnosticar problemas em personagens ou elencos existentes, e fazer coaching interativo. Use em qualquer conversa sobre criação, estrutura ou problemas de personagem, mesmo sem o usuário nomear 'arco': 'minha protagonista não funciona', 'personagens sem graça', 'vilão de papelão', 'o secundário rouba a cena', 'meu personagem não muda no final', 'montar o elenco da história', 'dar falha para o herói'. Comandos: /character create|diagnose|coach. Não escreve prosa ficcional, não destila vídeos (isso é topic-distill) e não cria notas no vault."
+description: "Applies Brandon Sanderson's character theory (character arcs, the three pillars of personality/motivation/values, proactivity, flaws and quirks) to create characters, diagnose problems in existing characters or casts, and run interactive coaching. Use in any conversation about creating, structuring, or fixing characters, even without the word 'arc': trigger phrases include 'minha protagonista não funciona', 'personagens sem graça', 'vilão de papelão', 'o secundário rouba a cena', 'meu personagem não muda no final', 'montar o elenco da história', 'dar falha para o herói', and English equivalents like 'my characters are flat', 'give my hero a flaw'. Commands: /character create|diagnose|coach. Does not write story prose, does not distill videos (that is topic-distill), and does not create notes in the vault."
 ---
 
 # character-writing
 
-Aplica frameworks de personagem extraídos das writing lectures de Brandon Sanderson 2025 (aulas #6 e #6.5, destiladas no vault `/home/renan/code/obsidian-backup/3. Resources/raw-topics/`). Referências em `references/`; cada modo carrega só o necessário.
+Applies character frameworks distilled from Brandon Sanderson's 2025 writing lectures (#6 and #6.5; vault: `/home/renan/code/obsidian-backup/3. Resources/raw-topics/`). References in `references/`; each mode loads only what it needs.
 
-## Modos
+## Modes
 
-| Modo | Comando | Recebe | Referências |
+| Mode | Command | Input | References |
 |---|---|---|---|
-| create | `/character create "<conceito>"` | conceito solto (ou perfil parcial) | arcs + technique |
-| diagnose | `/character diagnose` | perfil, sinopse ou rascunho colado no chat | diagnostics + technique |
-| coach | `/character coach` | nada; interativo | technique; os outros conforme a resposta |
+| create | `/character create "<concept>"` | loose concept (or partial profile) | arcs + technique |
+| diagnose | `/character diagnose` | profile, synopsis, or draft pasted in chat | diagnostics + technique |
+| coach | `/character coach` | nothing; interactive | technique; the others as answers require |
 
-Sem modo explícito, pergunte qual. Conceito novo → create; personagem/elenco existente com problema → diagnose.
+Without an explicit mode, ask which one. New concept → create; existing character/cast with a problem → diagnose.
 
-## Modo create
+## Create mode
 
-1. Conceito. Se faltar o essencial, pergunte antes de propor: função no elenco (protagonista / secundário / icônico / vilão), o que o personagem quer, o que precisa, por que não pode ter, e o arco pretendido (positivo / negativo / plano).
-2. Estruture os 3 pilares: personalidade, motivação, valores. O interno vem antes da aparência e das skills.
-3. Calibre proatividade e capabilidade à expectativa do gênero (thriller tolera mais proatividade sem aprendizado; fantasy espera arco).
-4. Dê falha (motor do arco) e quirk (assinatura, 10% acima da vida real). Marque o contraste com o resto do elenco.
-5. Proponha no formato abaixo. Termine com 2-3 decisões que só o autor pode tomar.
+1. Concept. If the essentials are missing, ask before proposing: cast role (protagonist / supporting / iconic / villain), what the character wants, what he needs, why he can't have it, and the intended arc (positive / negative / flat).
+2. Structure the three pillars: personality, motivation, values. The internal comes before looks and skills.
+3. Calibrate proactivity and capability to the genre's expectations (thriller tolerates more proactivity without learning; fantasy expects the arc).
+4. Give a flaw (arc engine) and a quirk (signature, 10% beyond real life). Mark the contrast with the rest of the cast.
+5. Propose in the format below. End with 2-3 decisions only the author can make.
 
 ```
-# Personagem: [nome/conceito]
-**Função:** [protagonista / secundário / icônico / vilão] (Lecture #N)
-**Arco:** [positivo | negativo | plano; o que muda, ou que se mantém e muda o mundo]
-**3 pilares:** personalidade: [...] · motivação: [...] · valores: [...]
-**Quer / não pode:** [quer] / [por que não pode ter]
-**Falha + quirk:** [falha] (origem/vinculação ao arco) · [quirk, 10% acima]
-**Como se revela:** [a escolha em pressão que o leitor vai julgar]
-**Contraste:** [com qual outro personagem, em que eixo]
-**Riscos/decisões:** 1. [...] 2. [...] 3. [...]
+# Character: [name/concept]
+**Role:** [protagonist / supporting / iconic / villain] (Lecture #N)
+**Arc:** [positive | negative | flat; what changes, or what stays while the world changes]
+**3 pillars:** personality: [...] · motivation: [...] · values: [...]
+**Want / can't have:** [want] / [why he can't have it]
+**Flaw + quirk:** [flaw] (origin/how it ties to the arc) · [quirk, 10% above life]
+**How he's revealed:** [the choice under pressure the reader will judge]
+**Contrast:** [against which other character, on which axis]
+**Risks/decisions:** 1. [...] 2. [...] 3. [...]
 ```
 
-**Exemplo (fragmento):**
-Input: "vilão que é o melhor amigo do herói"
-Output: `_Função:_ icônico-antagonista (Lecture #6.5) — não muda; testa. _Arco:_ plano... _Falha:_ convicção absoluta... _Como se revela:_ recusa o último pedido do herói sem hesitar.`
+**Example (fragment):**
+Input: "um vilão que é o melhor amigo do herói"
+Output: `_Role:_ iconic-antagonist (Lecture #6.5) — doesn't change; tests. _Arc:_ flat... _Flaw:_ absolute conviction... _How he's revealed:_ he refuses the hero's last request without hesitating.`
 
-## Modo diagnose
+## Diagnose mode
 
-1. Leia o texto. Antes de julgar, liste: função de cada personagem relevante, tipo de arco implícito, os 3 pilares onde visíveis, e as escolhas em pressão que servem de teste.
-2. Rode o checklist de diagnostics.md em ordem. Classifique: bloqueador / risco / sugestão.
-3. Para cada achado: evidência no texto + framework violado (com número da aula) + correção. Regra padrão: se um secundário rouba a cena, o fix não é rebaixar o secundário; é dar ao protagonista desenvolvimento faltante (fix do Wax).
-4. Não invente problemas. Prática fora do canônico que funciona: registre como escolha deliberada do autor.
+1. Read the text. Before judging, list: each relevant character's role, the implied arc type, the visible pillars, and the choices under pressure that serve as tests.
+2. Run the checklist in diagnostics.md in order. Classify each finding: blocker / risk / suggestion.
+3. For each finding: evidence in the text + violated framework (with lecture number) + correction. Default rule: if a supporting character steals the scene, the fix is not demoting the supporting; it is giving the protagonist missing development (the Wax fix).
+4. Do not invent problems. A non-canonical practice that works: record it as a deliberate author choice.
 
-## Modo coach
+## Coach mode
 
-Uma pergunta por rodada, na ordem de prioridade abaixo. Se uma resposta abrir uma brecha mais urgente, siga a brecha e registre por que adiou a lista.
+One question per turn, in the priority order below. The order is a starting point; if an answer opens a more urgent gap, follow it and note why the list was postponed.
 
-1. Qual é a função dele no elenco?
-2. Que tipo de arco: positivo, negativo ou plano?
-3. O que quer, o que precisa, por que não pode ter?
-4. Por que ele age (motivação) e o que defende (valores)?
-5. Qual é a falha que move o arco, e o quirk que o torna reconhecível?
-6. Quando e onde a mudança acontece — e o que a paga?
-7. Qual escolha em pressão revela quem ele realmente é?
+1. What is his role in the cast?
+2. Which arc type: positive, negative, or flat?
+3. What does he want, what does he need, why can't he have it?
+4. Why does he act (motivation), what does he stand for (values)?
+5. Which flaw drives the arc, and which quirk makes him recognizable?
+6. When and where does the change happen — and what pays for it?
+7. Which choice under pressure reveals who he really is?
 
-Ao fim, resuma em mini-ficha no formato do create e ofereça passar para diagnose.
+At the end, summarize as a mini-sheet in the create format and offer to move to diagnose.
 
-## Regras
+## Rules
 
-- Respostas em português. Cite frameworks com nome e aula ("arcos positivo/negativo/plano, Lecture #6.5").
-- Saída só no chat. Nada salvo no vault, nenhum arquivo criado; zettelkasten permanece manual.
-- Não escreva prosa da história (cenas, diálogos prontos). A skill propõe estrutura e diagnóstico.
-- Frameworks servem a diagnóstico e criação gradual; evite tratá-los como checklist. Se o personagem do usuário conflitar com uma camada, o personagem vence; registre o conflito.
-- Personagem com profissão realista (piloto, médico, advogado): recomende fontes primárias e contato com alguém do campo (Lecture #6, autenticidade).
-- O arco interno alimenta o plot (promessa de personagem, PPP). Se o usuário pedir interplay com enredo, use a skill plot-writing quando existir; senão trate pela aula #2 citada em diagnostics.md.
-- Se o usuário quiser revisar o material de origem, aponte o arquivo em raw-topics listado no topo de cada referência.
+- Reply to the user in Portuguese. Cite frameworks by name and lecture ("arcos positivo/negativo/plano, Lecture #6.5").
+- Output to chat only. Nothing saved to the vault, no files created; the zettelkasten stays manual.
+- Do not write story prose (scenes, ready dialogue). This skill proposes structure and diagnosis.
+- Frameworks serve gradual creation and diagnosis; do not treat them as a checklist. If the user's character conflicts with one layer, the character wins; record the conflict.
+- A character with a realistic profession (pilot, doctor, lawyer): recommend primary sources and contact with someone in the field (Lecture #6, authenticity).
+- The internal arc feeds the plot (character promise, PPP). If the user asks for interplay with the plot, use the plot-writing skill when present; otherwise handle it through Lecture #2 as cited in diagnostics.md.
+- If the user wants to review the source material, point to the raw-topics file listed at the top of each reference.

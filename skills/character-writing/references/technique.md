@@ -1,53 +1,53 @@
-# Técnica de personagem
+# Character technique
 
-Fontes (vault `/home/renan/code/obsidian-backup/3. Resources/raw-topics/`):
+Sources (vault `/home/renan/code/obsidian-backup/3. Resources/raw-topics/`):
 - `2026-08-24-creating-proactive-relatable-and-capable-characters.md` (Lecture #6, 2025)
 - `2026-08-24-character-arcs-sanderson.md` (Lecture #6.5, 2025)
-- Material de Lecture #2 (promessa de personagem) citado de `2026-08-12-promise-progress-payoff-teoria-do-enredo-brandon-sanderson.md`
+- Lecture #2 material (character promise) cited from `2026-08-12-promise-progress-payoff-teoria-do-enredo-brandon-sanderson.md`
 
-## 3 pilares: personalidade, motivação, valores
+## The 3 pillars: personality, motivation, values
 
-- Personalidade: quem ele é. Motivação: por que age. Valores: o que defende.
-- Os três precisam trabalhar juntos: personalidade sem motivação = personagem plano; motivação sem valores = ações inconsistentes.
-- O interno pesa mais que o externo: aparência e skills são o de menos ("not as important as their external art").
+- Personality: who he is. Motivation: why he acts. Values: what he stands for.
+- The three must work together: personality without motivation = flat character; motivation without values = inconsistent actions.
+- The internal outweighs the external: looks and skills are the least of it ("not as important as their external art").
 
-## Promessa de personagem (ponte com o plot)
+## The character promise (bridge to plot)
 
-- Lecture #2: a abertura pode prometer via personagem em miniatura — o que ele quer, o que precisa, por que não pode ter (Transformers: o garoto e o carro). O personagem novo no meio da história traz promessas inatas: defeitos, limitações e desafios sobre os quais o leitor espera resposta.
-- A versão funcional para ficha de personagem: quer / precisa / por que não pode ter.
+- Lecture #2: an opening can promise through the character in miniature — what he wants, what he needs, why he can't have it (Transformers: the boy and the car). A character introduced mid-story carries innate promises: flaws, limitations, and challenges the reader expects answered.
+- The working version for a character sheet: want / need / why he can't have it.
 
-## Falha e quirk
+## Flaw and quirk
 
-- Falha (flaw): problema de caráter que o personagem deve resolver; motor do arco. Sem ela, herói competente = blando ("They make them an absolute badass and then don't make them flawed in any interesting way... they become bland").
-- Quirk: mania que o torna reconhecível. Calibração do Sanderson: 10% acima da vida real (a analogia dos Coen Brothers: paródia é 100%, filme deles é 10%).
-- Elenco: "contrast is your friend". Cada personagem com quirk, viewpoint e reação própria aos mesmos eventos; assinaturas vocais/sonoras para manter elenco grande legível.
-- Dose: um ou dois secundários "Wayne-like" (quirk forte) por livro; elenco todo assim cansa.
+- Flaw: a character problem the character must solve; the arc's engine. Without one, a competent hero goes bland ("They make them an absolute badass and then don't make them flawed in any interesting way... they become bland").
+- Quirk: the tic that makes him recognizable. Sanderson's calibration: 10% above real life (the Coen Brothers analogy: parody is 100%, their films are 10%).
+- Cast: "contrast is your friend". Every character with a quirk, viewpoint, and own reaction to the same events; vocal/sound signatures to keep a big cast legible.
+- Dose: one or two "Wayne-like" supporting characters (strong quirk) per book; an entire cast like that numbs.
 
-## Diálogo como show don't tell
+## Dialogue as show don't tell
 
-- "Dialogue tends to be a stronger show versus tell": o modo de falar — manias, escolha de palavras, conflito — revela quem o personagem é melhor que descrição direta.
-- Ritmo: os olhos do leitor "glaze over" se uma pessoa fala demais; quebrar fala longa com interjeições e respostas mantém engajamento.
+- "Dialogue tends to be a stronger show versus tell": how he speaks — tics, word choice, conflict — reveals who he is better than direct description.
+- Rhythm: the reader's eyes "glaze over" when one person talks too long; break long speeches with interjections and replies.
 
-## Escolhas em pressão (a revelação)
+## Choices under pressure (the reveal)
 
-- Personagens revelam-se pelo que fazem em pressão e como lidam com o resultado — mais que por qualquer descrição.
-- Má escolha grande exige motivação estabelecida antes (teste Robin Hobb): motivação real = "amigos que erram".
+- Characters reveal themselves by what they do under pressure and how they handle the result — more than by any description.
+- A big bad choice requires an established motivation first (the Robin Hobb test): real motivation = "friends who err".
 
-## Suspense vs mistério: sinalizar traições
+## Suspense vs mystery: signposting betrayals
 
-- "Signpost a betrayal": ter o traidor declarar (ou o leitor deduzir) cedo cria suspense, não mistério barato; o momento "Sixth Sense" de revisitar pistas depende dos indícios postos antes.
-- Conhecimento assimétrico (leitor sabe, personagem não) é ferramenta do próprio enredo; em personagem, o equivalente é o preparo do arco: a queda só convence se os degraus estiverem mostrados.
+- "Signpost a betrayal": having the traitor declare it (or the reader deduce it) early creates suspense, not cheap mystery; the "Sixth Sense moment" of rereading clues depends on the signs planted before.
+- Asymmetric knowledge (reader knows, character doesn't) is a plot tool; its character equivalent is arc preparation: the fall convinces only if the steps are shown.
 
-## Conflito: externo primeiro, interno para profundidade
+## Conflict: external first, internal for depth
 
-- A estrutura prática da história vem do conflito externo; o interno (luta do arco) adiciona dimensão. Para icônicos, o conflito é principalmente externo e isso é o esperado.
-- Personagens precisam de falha, motivação e stakes estabelecidos cedo; personagem que comete más escolhas com motivação real ganha o leitor.
+- The story's practical structure comes from the external conflict; the internal (the arc's struggle) adds dimension. For iconics the conflict is mainly external, and that is expected.
+- Characters need flaws, motivation, and stakes established early; a character making bad choices with real motivation wins the reader.
 
-## Autenticidade por fontes primárias
+## Authenticity through primary sources
 
-- Para profissão de campo real (piloto, médico, advogado, artista), reading primary sources "is just enormously helpful"; melhor ainda: um especialista lendo e apontando erros ("fighter pilots to read it and I said all right what am I doing wrong").
-- Aplicação: quando o personagem exerce profissão especializada, recomende fontes primárias e contato com praticantes antes do rascunho avançar.
+- For a real-world profession (pilot, doctor, lawyer, artist), reading primary sources "is just enormously helpful"; better still: an expert reading and flagging errors ("fighter pilots to read it and I said all right what am I doing wrong").
+- Application: when the character holds a specialized profession, recommend primary sources and practitioner contact before the draft advances.
 
-## Prática deliberada
+## Deliberate practice
 
-- A resposta da aula para a maioria das perguntas: "practice a whole bunch. See how professionals have done it, try it yourself, and work your way through it." Estudar autores (Robin Hobb para realismo), observar, tentar.
+- The lecture's answer to most questions: "practice a whole bunch. See how professionals have done it, try it yourself, and work your way through it." Study authors (Robin Hobb for realism), observe, try.

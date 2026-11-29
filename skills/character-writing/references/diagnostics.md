@@ -1,71 +1,71 @@
-# Checklist de diagnose (personagem)
+# Diagnose checklist (characters)
 
-Fontes: aulas #6 e #6.5 (2025), destiladas no vault; item 2 usa ponte com Lecture #2. Ordem de prioridade: itens 1-3 são os bloqueadores mais comuns; o resto, risco ou sugestão. Rodar em ordem e classificar.
+Sources: lectures #6 and #6.5 (2025), distilled in the vault; item 2 uses the Lecture #2 bridge. Priority order: items 1-3 are the most common blockers; the rest are risks or suggestions. Run in order and classify.
 
-Bloqueador = o leitor sente imediatamente. Risco = degrada a experiência a médio prazo. Sugestão = refinamento.
+Blocker = the reader feels it immediately. Risk = degrades the experience in the medium term. Suggestion = refinement.
 
-## 1. Blando: competência sem falha (bloqueador, Lecture #6.5)
+## 1. Bland: competence without flaw (blocker, Lecture #6.5)
 
-- Protagonista "badass" sem falha interessante; escolhas sem custo; conflito só externo ganho com facilidade.
-- Pergunta: qual falha o impede AGORA de resolver o problema central, e em que cena isso aparece?
-- Correção: dar falha com origem (ligada à motivação/valores) e colocá-la no caminho da solução; a competência continua, mas paga pedágio.
+- A "badass" protagonist with no interesting flaw; costless choices; external conflict won with ease.
+- Question: which flaw stops him from solving the central problem NOW, and in which scene does it appear?
+- Fix: give a flaw with an origin (tied to motivation/values) and place it in the path of the solution; competence stays, but it pays a toll.
 
-## 2. Problema Wayne: secundário rouba a cena (bloqueador, Lecture #6.5)
+## 2. The Wayne problem: a supporting character steals the scene (blocker, Lecture #6.5)
 
-- Sinal: o leitor (ou o próprio autor) acha o secundário mais interessante que o protagonista.
-- Diagnóstico errado: rebaixar ou cortar o secundário. Fix correto: dar ao protagonista desenvolvimento faltante (motivação clara, falha, quirk) — o fix do Wax.
-- Verificar dose: mais de 1-2 secundários com quirk muito forte por livro = saturação; encolher a dose dos secundários só depois de consertar o protagonista.
+- Signal: the reader (or the author) finds the supporting more interesting than the protagonist.
+- Wrong diagnosis: demote or cut the supporting. Correct fix: give the protagonist the missing development (clear motivation, flaw, quirk) — the Wax fix.
+- Check the dose: more than 1-2 supporting characters with a strong quirk per book = saturation; shrink the supporting dose only after fixing the protagonist.
 
-## 3. Má escolha sem motivação estabelecida (bloqueador, Lecture #6.5 — teste Robin Hobb)
+## 3. Bad choice without a motivation established (blocker, Lecture #6.5 — the Robin Hobb test)
 
-- O personagem toma a decisão que o arco exige, mas o leitor não comprou a motivação antes.
-- Correção: voltar e estabelecer a motivação em cena (vida diária, valores em ação) antes da decisão; ou trocar a decisão por outra que a motivação atual sustente.
+- The character makes the decision the arc requires, but the reader never bought the motivation.
+- Fix: go back and establish the motivation on the page (daily life, values in action) before the decision; or swap the decision for one the current motivation supports.
 
-## 4. Mudança de graça (risco, Lecture #6)
+## 4. Free change (risk, Lecture #6)
 
-- O personagem "vira forte/sábio/leve" no final sem degraus mostrados; mudança dinâmica deve ser orgânica e merecida (fundada nas escolhas dele).
-- Correção: mapear os degraus (evento → reação → escolha → custo) e inserir o que falta, ou trocar o arco para plano/negativo se a história não sustenta mudança.
+- The character "becomes strong/wise/kind" at the end without shown steps; dynamic change must feel organic and earned (grounded in his choices).
+- Fix: map the steps (event → reaction → choice → cost) and insert what's missing, or switch to a flat/negative arc if the story doesn't support change.
 
-## 5. Passividade acima da expectativa do gênero (risco, Lecture #6)
+## 5. Passivity above genre expectation (risk, Lecture #6)
 
-- Personagem só reage; o que empurra a trama são os outros. Em gênero de proatividade alta (thriller, ação), isso desliga o leitor.
-- Correção: dar ao personagem uma decisão própria em cada marco (o que ele TENTA, com o que tem); deixe a falha explicar o fracasso, não a ausência de tentativa.
+- The character only reacts; others push the plot. In a high-proactivity genre (thriller, action), that disengages the reader.
+- Fix: a decision of his own at every milestone (what he ATTEMPTS, with what he has); let the flaw explain the failure, not the absence of attempt.
 
-## 6. Elenco indistinto (risco, Lecture #6)
+## 6. Indistinct cast (risk, Lecture #6)
 
-- Personagens intercambiáveis na voz; falas longas de um único falante; ninguém reage diferentemente ao mesmo evento.
-- Correção: mapear eixos de contraste (voz, quirk, valor em conflito); 10% de exagero por personagem; quebrar falas longas com interjeições.
+- Interchangeable voices; long single-speaker speeches; nobody reacts differently to the same event.
+- Fix: map contrast axes (voice, quirk, values in conflict); 10% exaggeration per character; break long speeches with interjections.
 
-## 7. Arco tipo errado para a função (risco, Lecture #6.5)
+## 7. Wrong arc type for the role (risk, Lecture #6.5)
 
-- Icônico obrigado a mudar (perde a função de teste); vilão forçado a redenção que a história não preparou; protagonista declarado dinâmico que nunca decide nada.
-- Correção: trocar o tipo de arco ao papel real do personagem na história, ou realocar a função (protagonista ↔ deuteragonista).
+- An iconic forced to change (loses the testing function); a villain forced into redemption the story never prepared; a declared dynamic protagonist who never decides anything.
+- Fix: switch the arc type to the character's real function in the story, or reallocate the role (protagonist ↔ deuteragonist).
 
-## 8. Traição/virada de personagem sem sinalização (risco, Lecture #6)
+## 8. Betrayal/turn without signposting (risk, Lecture #6)
 
-- O traidor aparece do nada; a queda convence menos que o preparo. Suspense (leitor sabe/espera) > mistério barato.
-- Correção: signpost — o traidor declara ou o leitor deduz cedo; planeje o momento "Sixth Sense" de releitura das pistas.
+- The traitor appears from nothing; the fall convinces less than the preparation. Suspense (reader knows/expects) > cheap mystery.
+- Fix: signpost — the traitor declares or the reader deduces early; plan the "Sixth Sense" moment of rereading the clues.
 
-## 9. Profissão irrealista (sugestão, Lecture #6)
+## 9. Unrealistic profession (suggestion, Lecture #6)
 
-- Personagem exerce profissão especializada sem fonte primária ou contato com praticante.
-- Correção: fontes primárias + um especialista para apontar erros antes do rascunho final.
+- Character holds a specialized profession with no primary source or practitioner contact.
+- Fix: primary sources + one expert to flag errors before the final draft.
 
-## 10. Exposição por telling (sugestão, Lecture #6)
+## 10. Exposition by telling (suggestion, Lecture #6)
 
-- Quem o personagem é explicado em narração instead of dialogado/escolhido.
-- Correção: mover a revelação para fala em conflito e para escolhas em pressão; narre só o que nem diálogo nem ação mostram.
+- Who the character is explained in narration instead of spoken and chosen.
+- Fix: move the reveal into speech in conflict and into choices under pressure; narrate only what neither dialogue nor action shows.
 
-## Interplay com o plot (ponte, Lecture #2)
+## Interplay with the plot (bridge, Lecture #2)
 
-- Arco interno alimentando o PPP: o que o personagem quer/não-pode define o tipo de progresso da história; falhas do personagem devem produzir falhas merecidas no try/fail.
-- Se a skill plot-writing estiver instalada, use-a para o lado do enredo; senão, trate com a citação acima.
+- The internal arc feeding the PPP: what the character wants/can't-have defines the story's progress type; the character's flaws must produce earned failures in the try/fail.
+- If the plot-writing skill is installed, use it for the plot side; otherwise handle it with the citation above.
 
-## Saída padrão do diagnose
+## Standard diagnose output
 
-Tabela:
+Table:
 
-| # | Achado | Severidade | Evidência | Framework (aula) | Correção |
+| # | Finding | Severity | Evidence | Framework (lecture) | Fix |
 |---|---|---|---|---|---|
 
-Fechamento: 2-3 traços/fatos que o personagem precisa estabelecer cedo (quer/não-pode, falha, quirk) e onde.
+Closing: 2-3 traits/facts the character must establish early (want/can't-have, flaw, quirk) and where.

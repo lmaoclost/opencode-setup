@@ -1,77 +1,76 @@
-# Checklist de diagnose
+# Diagnose checklist
 
-Fontes: aulas #2 a #4.5 (2025), destiladas no vault. Ordem de prioridade: itens 1-3 são os bloqueadores mais comuns; o resto, risco ou sugestão. Rodar em ordem e classificar.
+Sources: lectures #2 through #4.5 (2025), distilled in the vault. Priority order: items 1-3 are the most common blockers; the rest are risks or suggestions. Run in order and classify.
 
-Bloqueador = o leitor sente imediatamente. Risco = degrade a experiência a médio prazo. Sugestão = refinamento.
+Blocker = the reader feels it immediately. Risk = degrades the experience in the medium term. Suggestion = refinement.
 
-## 1. Alinhamento promessa ↔ progresso (bloqueador, Lecture #2)
+## 1. Promise ↔ progress alignment (blocker, Lecture #2)
 
-O tédio é o sintoma mais frequente de desalinhamento.
+Boredom is the most frequent misalignment symptom.
 
-- Lista primeiro as promessas da abertura (tom, cold open, personagem, Big P implícito) e o progresso entregue por sequência.
-- Subprogresso existe? É uma side quest lida ou uma sequência vital?
-- Teste do The Last Jedi: o personagem foi prometido para fazer X, e a história oferece Y?
-- Correção padrão: novas promessas. O progresso é o que o autor quer contar; mudá-lo raramente sai bem.
-- Fix rápido quando o desvio é necessário: dar ao protagonista conflito pessoal com o desvio (Oathbringer: "não chegar em C mata quem ele ama"). Worldbuilding não salva progresso quebrado.
+- First list the opening promises (tone, cold open, character, implicit Big P) and the progress delivered per sequence.
+- Is there sub-progress? Is it read as a side quest or as a vital sequence?
+- The Last Jedi test: the character was promised to do X, and the story offers Y?
+- Default fix: new promises. The progress is what the author wants to tell; changing it rarely works.
+- Fast fix when the detour is necessary: give the protagonist personal conflict with the detour (Oathbringer: "not reaching C kills someone he loves"). Worldbuilding does not save broken progress.
 
-## 2. Obstáculo sem função (bloqueador, Lecture #3)
+## 2. Obstacle without function (blocker, Lecture #3)
 
-Para cada obstáculo relevante: ele força crescimento, reforça o que foi aprendido, ou mostra falha? Sem uma das três, é evento por adicionar evento.
+For every relevant obstacle: does it force growth, reinforce what was learned, or show failure? Without one of those, it is an event added for its own sake.
 
-Correção: cortar, ou atribuir uma das funções.
+Fix: cut it, or assign one of the three functions.
 
-## 3. Try/fail ausente o débil (bloqueador, Lecture #3 e #4.5)
+## 3. Missing or weak try/fail (blocker, Lectures #3 and #4.5)
 
-- O sucesso chega sem falha antes? A vitória fica barata.
-- A falha veio das tentativas mais inteligentes? Falha burra não prova nada. Falha deve vir de limitação do personagem (conectada ao arco) ou do vilão que antecipou (out-thunk).
-- Correção: inserir round de falha inteligente nos marcos.
+- Does success come without a prior failure? Then victory is cheap. The failure must come from the smartest attempts: through the character's limitation (tied to the arc) or through the villain's anticipation (out-thunk).
+- Fix: insert a smart failure round at the milestones.
 
-## 4. Pergunta dramática e Big P (risco, Lecture #3 e #4)
+## 4. Dramatic question and Big P (risk, Lectures #3 and #4)
 
-- A pergunta dramática foi postada até o fim do ato 1?
-- O Big P cabe em 1-2 frases? O tipo de plot (little p) foi prometido cedo?
-- Big P alterado sem justificativa → leitor sente "não original". Correção: re-promise, ou subverter com sinalização clara.
+- Is the dramatic question posed by the end of act one?
+- Does the Big P fit in 1-2 sentences? Was the plot type (little p) promised early?
+- Big P changed without justification → the reader feels "unoriginal". Fix: re-promise, or subvert with clear signaling.
 
-## 5. Midpoint e ato 2 (risco, Lecture #3)
+## 5. Midpoint and act two (risk, Lecture #3)
 
-- O meio reformula a história (twist, escalada, tornar tudo pessoal)?
-- Ato 2 em ação crescente, tentativas que pioram o problema porque faltam skill ou conhecimento?
+- Does the middle reframe the story (twist, escalation, making it personal)?
+- Act 2 in rising action, with attempts that worsen the problem because skill or knowledge is missing?
 
-## 6. Payoff (risco, Lecture #2)
+## 6. Payoff (risk, Lecture #2)
 
-- Surpreendente mas inevitável? Chegou com negação plausível (escalada) o com twist? Twist é opcional; escalada conta tanto ou mais.
-- O sucesso pagou preço? Payoff sem custo sofre (fantasmas de Minas Tirith vs Helms Deep).
+- Surprising yet inevitable? Did it arrive through plausible denial (escalation) or a twist? A twist is optional; escalation counts as much or more.
+- Did the success pay a price? A price-free payoff suffers (the ghosts of Minas Tirith vs Helm's Deep).
 
-## 7. Gorila na cabine telefônica (risco, Lecture #3)
+## 7. Gorilla in the phone booth (risk, Lecture #3)
 
-- Algum elemento expulsa a maioria dos leitores com pergunta que a história não responde?
-- Maioria trava no mesmo ponto → enderece. Caso isolado, respondível numa frase → ignore. Ferramenta intermediária: "hang a lantern on it".
+- Any element kicks out the majority of readers with a question the story does not answer?
+- Most trip at the same point → address it. Isolated case, answerable in one sentence → ignore. Intermediate tool: "hang a lantern on it".
 
-## 8. Falha, impedimento e desafio misturados (risco, Lecture #3)
+## 8. Flaw / handicap / challenge mixed up (risk, Lecture #3)
 
-- O que a história exige que seja resolvido (falha)? O que deve permanecer (handicap autoimposto)? O que se contorna sem conserto (desafio legítimo)?
-- Resolver o tipo errado mata o interesse (regenerar o braço).
+- What does the story demand solved (flaw)? What should remain (self-imposed handicap)? What gets navigated without a fix (legitimate challenge)?
+- Fixing the wrong type kills the interest (regrowing the arm).
 
-## 9. Escopo, tamanho e ritmo (risco, Lectures #2 e #4.5)
+## 9. Scope, size and pace (risk, Lectures #2 and #4.5)
 
-- Escopo prometido combina com a contagem de palavras? (80-100k = lido num dia; 150k+ = salvar o mundo) Ver tabela em archetypes.md.
-- Conflito externo ininterrupto exaure perto de 70-100k: há respiros e variação? Saltos temporais foram sinalizados como padrão cedo?
+- Does the promised scope match the word count? (80-100k = read in a day; 150k+ = save the world). See the table in archetypes.md.
+- Uninterrupted external conflict wears out near 70-100k: are there breathers and variation? Are time skips signaled as an established pattern early?
 
-## 10. Capítulos e break points (sugestão, Lecture #4.5)
+## 10. Chapters and break points (suggestion, Lecture #4.5)
 
-- O tamanho do capítulo se alinha à experiência desejada (imersão no épico, impulso no thriller)?
-- Em obras longas, as quebras permitem retomada sem perder o fio?
+- Does the chapter size align with the intended experience (immersion in epic, momentum in thriller)?
+- In long works, do the breaks allow resuming without losing the thread?
 
-## 11. Conhecimento seletivo (sugestão, Lecture #4)
+## 11. Selective knowledge (suggestion, Lecture #4)
 
-- Há suspense usável: o leitor sabe o que o personagem não sabe (traidor, bomba)? Está controlado?
-- Memory loss? Precisa de plano para o retorno da memória e de pequenos plots engajantes no gap.
+- Usable suspense: the reader knows what the character does not (traitor, bomb)? Is it controlled?
+- Memory loss? It needs a plan for when memory returns and engaging little plots to fill the gap.
 
-## Saída padrão do diagnose
+## Standard diagnose output
 
-Tabela:
+Table:
 
-| # | Achado | Severidade | Evidência | Framework (aula) | Correção |
+| # | Finding | Severity | Evidence | Framework (lecture) | Fix |
 |---|---|---|---|---|---|
 
-Fechamento: 2-3 promessas que a história precisa fazer cedo (e quando: abertura por cold open vs fim do ato 1).
+Closing: 2-3 promises the story must make early (and when: opening via cold open vs end of act one).

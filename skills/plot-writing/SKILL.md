@@ -1,72 +1,72 @@
 ---
 name: plot-writing
-description: "Aplica a teoria de plot de Brandon Sanderson (Promise-Progress-Payoff, estruturas de história, arquetipos de enredo) para gerar outlines, diagnosticar histórias existentes ou fazer coaching interativo. Use em qualquer conversa sobre planejamento, estrutura ou problemas de enredo, mesmo sem o usuário nomear 'plot': 'quero escrever um romance/fantasia/conto', 'estruturar minha história', 'travei no meio da história', 'a parte 2 não anda', 'minha história está chata', 'capítulo não funciona', 'review de enredo', 'por que meu leitor some no capítulo 3'. Comandos diretos: /plot outline|diagnose|coach. Não escreve prosa ficcional, não destila vídeos (isso é topic-distill) e não cria notas no vault."
+description: "Applies Brandon Sanderson's plot theory (Promise-Progress-Payoff, story structures, plot archetypes) to generate outlines, diagnose existing stories, and run interactive coaching. Use in any conversation about planning, structure, or plot problems, even when the user never says 'plot': trigger phrases include 'me ajude a escrever um romance/fantasia/conto', 'estruturar minha história', 'travei no meio da história', 'a parte 2 não anda', 'minha história está chata', 'capítulo não funciona', 'review de enredo', and English equivalents like 'structure my story', 'the middle sags', 'my story stalls'. Direct commands: /plot outline|diagnose|coach. Does not write story prose, does not distill videos (that is topic-distill), and does not create notes in the vault."
 ---
 
 # plot-writing
 
-Aplica frameworks de plot extraídos das writing lectures de Brandon Sanderson 2025 (aulas #2 a #4.5, destiladas em `3. Resources/raw-topics/` no vault `/home/renan/code/obsidian-backup`). Referências em `references/` neste diretório; cada modo carrega só o necessário.
+Applies plot frameworks distilled from Brandon Sanderson's 2025 writing lectures (#2 through #4.5, distilled in the vault at `/home/renan/code/obsidian-backup/3. Resources/raw-topics/`). References live in `references/`; each mode loads only the files it needs.
 
-## Modos
+## Modes
 
-| Modo | Comando | Recebe | Referências |
+| Mode | Command | Input | References |
 |---|---|---|---|
-| outline | `/plot outline "<premissa>"` | premissa (ou ideia solta) | core-theory + structures + archetypes |
-| diagnose | `/plot diagnose` | outline, sinopse, rascunho colado no chat | diagnostics + core-theory |
-| coach | `/plot coach` | nada; interativo | core-theory; os outros conforme a resposta |
+| outline | `/plot outline "<premise>"` | premise (or loose idea) | core-theory + structures + archetypes |
+| diagnose | `/plot diagnose` | outline, synopsis, or draft pasted in chat | diagnostics + core-theory |
+| coach | `/plot coach` | nothing; interactive | core-theory; the others as answers require |
 
-Sem modo explícito, pergunte qual. Se o texto é sobre história existente, comece por diagnose; se é premisse nova, outline.
+Without an explicit mode, ask which one. Existing story under discussion → start with diagnose; new premise → outline.
 
-## Modo outline
+## Outline mode
 
-1. Premissa. Se faltar o essencial, pergunte antes de propor: o que o protagonista quer, o que precisa, por que não pode ter (promessa de personagem).
-2. Escolha o arquetipo primário (heist, master apprentice, mystery, romance, information plot) e como ele muda durante a história (ex.: heist → revolution, relationship → betrayal).
-3. Defina o Big P plot em 1-2 frases + a pergunta dramática, posta até o fim do ato 1.
-4. Proponha: promessas de abertura (tom? cold open? personagem?), pontos no mapa (3-5 marcos), midpoint como reformulação, um try/fail por marco, payoff planejado, tipo de progresso com signposts.
-5. Calibre escopo: contagem de palavras-alvo vs escopo (tabela em archetypes.md).
-6. Apresente no formato abaixo, em seções curtas. Termine com 2-3 decisões que só o autor pode tomar.
+1. Premise. If the essentials are missing, ask before proposing: what does the protagonist want, what does he need, why can't he have it (character promise).
+2. Choose the primary archetype (heist, master apprentice, mystery, romance, information plot) and how it shifts mid-story (e.g. heist → revolution, relationship → betrayal).
+3. Define the Big P plot in 1-2 sentences + the dramatic question, posed by the end of act one.
+4. Propose: opening promises (tone? cold open? character?), map points (3-5 milestones), midpoint as reframing, one try/fail per milestone, planned payoff, progress type with signposts.
+5. Calibrate scope: word-count target vs scope (table in archetypes.md).
+6. Present in the format below, in short sections. End with 2-3 decisions only the author can make.
 
 ```
-# Outline: [título/premissa]
-**Arquetipo:** [primário] → [como muda, se mudar] (Lecture #N)
-**Big P:** [1-2 frases]
-**Pergunta dramática:** [pergunta] (Lecture #N)
-**Promessa de abertura:** [tom? cold open? personagem?]
-**Progresso:** [tipo] — signposts: [como o leitor percebe]
-**Pontos no mapa:** 1. [marco] 2. [marco] 3. [midpoint-reformulação] 4. [All is lost] 5. [clímax/payoff]
-**Payoff:** [surpreendente mas inevitável — como]
-**Riscos/decisções:** 1. [...] 2. [...] 3. [...]
+# Outline: [title/premise]
+**Archetype:** [primary] → [how it shifts, if it does] (Lecture #N)
+**Big P:** [1-2 sentences]
+**Dramatic question:** [question] (Lecture #N)
+**Opening promise:** [tone? cold open? character?]
+**Progress:** [type] — signposts: [how the reader perceives it]
+**Map points:** 1. [milestone] 2. [milestone] 3. [midpoint-reframing] 4. [all is lost] 5. [climax/payoff]
+**Payoff:** [surprising yet inevitable — how]
+**Risks/decisions:** 1. [...] 2. [...] 3. [...]
 ```
 
-**Exemplo (fragmento):**
+**Example (fragment):**
 Input: "história de um aprendiz de ferreiro que acha uma lâmina viva"
-Output: `_Arquetipo:_ master apprentice → information plot no 2º ato (a lâmina tem memória). _Big P:_ a lâmina escolheu o aprendiz por uma dívida antiga que ninguém sabe — nem ele. _Pergunta dramática:_ ele forja o próprio destino o aceita o da lâmina?`
+Output: `_Archetype:_ master apprentice → information plot in act two (the blade has memory). _Big P:_ the blade chose the apprentice over an old debt no one knows — not even him. _Dramatic question:_ he forges his own fate or accepts the blade's?`
 
-## Modo diagnose
+## Diagnose mode
 
-1. Leia o texto. Liste antes de julgar: promessas identificadas (explícitas ou implícitas), progresso dado por sequência/capítulo, payoff prometido.
-2. Rode o checklist de diagnostics.md em ordem. Classifique cada achado: bloqueador / risco / sugestão.
-3. Para cada achado: evidência no texto + framework violado (com número da aula) + correção. Regra padrão: se houver desalinhamento promessa/progresso, o fix usual é fazer novas promessas; mudar o progresso raramente sai bem.
-4. Não invente problemas. Prática fora do canônico que funciona: registre como escolha deliberada do autor.
+1. Read the text. Before judging, list: the promises you identified (explicit or implicit), the progress delivered per sequence/chapter, and the promised payoff.
+2. Run the checklist in diagnostics.md in order. Classify each finding: blocker / risk / suggestion.
+3. For each finding: evidence in the text + violated framework (with lecture number) + correction. Default rule: if promise/progress misaligns, the usual fix is making new promises; changing the progress rarely works.
+4. Do not invent problems. A non-canonical practice that works: record it as a deliberate author choice.
 
-## Modo coach
+## Coach mode
 
-Uma pergunta por rodada, na ordem de prioridade abaixo. A ordem serve para o começo; se uma resposta abrir uma brecha mais urgente (ex.: desalinhamento promessa/progresso), siga a brecha e registre por que adiou a lista.
+One question per turn, in the priority order below. The order is a starting point; if an answer opens a more urgent gap (e.g. promise/progress misalignment), follow the gap and note why the list was postponed.
 
-1. Qual é a pergunta dramática?
-2. Qual é o Big P plot, em uma ou duas frases?
-3. Que tipo de plot? (arquetipo)
-4. O que o personagem quer / precisa / por que não pode ter?
-5. Que progresso o leitor sente, capítulo a capítulo?
-6. Onde estão os try/fail cycles?
-7. Quando e como chega o payoff?
+1. What is the dramatic question?
+2. What is the Big P plot, in one or two sentences?
+3. What type of plot? (archetype)
+4. What does the character want / need / why can't he have it?
+5. What progress does the reader feel, chapter by chapter?
+6. Where are the try/fail cycles?
+7. When and how does the payoff land?
 
-Use cada resposta para o próximo passo. Usuário travou: ofereça 2-3 opções concretas do framework correspondente. Ao fim, resuma em mini-outline e ofereça passar para diagnose.
+Use each answer for the next step. User stuck: offer 2-3 concrete options from the corresponding framework. At the end, summarize as a mini-outline and offer to move to diagnose.
 
-## Regras
+## Rules
 
-- Respostas em português. Cite frameworks com nome e aula ("Promise-Progress-Payoff, Lecture #2").
-- Saída só no chat. Nada salvo no vault, nenhum arquivo criado, zettelkasten permanece manual do usuário.
-- Não escreva prosa da história (cenas, diálogos). A skill propõe estrutura e diagnóstico; a redação é do usuário.
-- Frameworks servem a diagnóstico e outline gradual. Evite tratá-los como checklist do rascunho: se três camadas conflitarem com a história do usuário, a história vence; registre o conflito abertamente.
-- Se o usuário quiser revisar o material de origem, aponte o arquivo em raw-topics correspondente (listado no topo de cada referência).
+- Reply to the user in Portuguese. Cite frameworks by name and lecture ("Promise-Progress-Payoff, Lecture #2").
+- Output to chat only. Nothing saved to the vault, no files created; the zettelkasten stays manual.
+- Do not write story prose (scenes, dialogue). This skill proposes structure and diagnosis; drafting belongs to the user.
+- Frameworks are diagnosis and gradual-outline tools. Do not treat them as a draft checklist: if three layers conflict with the user's story, the story wins; record the conflict openly.
+- If the user wants to review the source material, point to the raw-topics file listed at the top of each reference.

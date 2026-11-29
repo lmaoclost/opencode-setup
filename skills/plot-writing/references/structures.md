@@ -1,82 +1,82 @@
-# Estruturas de história
+# Story structures
 
-Fonte: Lecture #3 (2025), destilada em `/home/renan/code/obsidian-backup/3. Resources/raw-topics/2026-08-24-story-structures-plot-theory-sanderson.md`. Cada modelo é uma receita distinta para gerar conflito e sinalizar progresso. Nenhum é sagrado.
+Source: Lecture #3 (2025), distilled at `/home/renan/code/obsidian-backup/3. Resources/raw-topics/2026-08-24-story-structures-plot-theory-sanderson.md`. Each model is a different recipe for generating conflict and signaling progress. None is sacred.
 
-## Enredo é conflito + progresso
+## Plot is conflict + progress
 
-- "O rei morreu" é fato; "e então a rainha morreu de tristeza" ainda não é história. História = a luta e o que acontece emocionalmente com os personagens durante ela.
-- Progresso pode ser regressivo: Breaking Bad desliza para trás, e esse deslize é exatamente o ponto. Pergunta-guia: como o leitor percebe que algo está mudando?
+- "The king died" is a fact; "and then the queen died of grief" is still not a story. Story = the struggle and what happens to the characters emotionally during it.
+- Progress can be regressive: Breaking Bad slides backward, and that slide is the point. Guide question: how does the reader perceive that something is moving?
 
-## Obstáculos com propósito
+## Obstacles with purpose
 
-Todo obstáculo deve fazer uma de três:
+Every obstacle must do one of three things:
 
-1. Forçar crescimento (do personagem ou da história)
-2. Reforçar algo aprendido (provar que aquela pista/insight importa)
-3. Mostrar falha (o personagem ainda não está pronto; o mentor morre e a ausência força o crescimento)
+1. Force growth (of the character or the story)
+2. Reinforce something learned (prove that that clue/insight matters)
+3. Show failure (the character is not ready yet; the mentor dies and the absence forces growth)
 
-Sem isso, é "evento por adicionar evento", e para de parecer história.
+Without that, it is "an event added for the sake of event", and it stops reading like a story.
 
 > "Your obstacles should force, reinforce or show failure or growth in some way..."
 
 ## Cook vs chef
 
-- Qualquer framework tratado como checklist destrói histórias. Caso Lucas: maestria do monomito no Star Wars original; nas prequelas, inclusive virginal de Anakin só para fechar o checklist — o público sentiu.
-- Se a estrutura não estiver servindo à história, jogue fora. Ninguém confere se o seu ponto de 2/3 caiu na página certa.
+- Any framework treated as a checklist destroys stories. The Lucas case: mastery of the monomyth in the original Star Wars; in the prequels, the virgin birth of Anakin included only to check the box — the audience felt it.
+- If a structure stops serving the story, throw it away. Nobody checks whether your 2/3 point landed on the right page.
 
-## Jornada do Herói / Story Circle
+## Hero's Journey / Story Circle
 
-- Campbell (monomito) destilado por Dan Harmon: descanso/ignorância → recusa do chamado → travessia do limiar (sem volta) → estrada das provações → confronto com a escuridão interior → transformação pagando preço → elixir → retorno melhorando a sociedade. Tema: criança vira adulto.
-- Utilizável, mas rígido para uso frequente. Críticas acadêmicas a Campbell: sem fontes, ignora contraexemplos (Cinderela segue a jornada e ninguém comenta).
-- Séries aninham círculos: episódio IV é círculo completo e primeiro ato da trilogia ao mesmo tempo; o Império refaz as provações em escala maior; o elixir verdadeiro é redimir Vader. Sinalização separada: capital-P Plot (destruir a Estrela) vs história real (virar Jedi e redimir o pai).
-- Tragédia grega = progresso regressivo: falha destacada repetidamente, recusa do elixir, desastre (previsão de Sanderson para Nome do Vento 3).
+- Campbell (monomyth) distilled by Dan Harmon: rest/ignorance → call → refusal → crossing the threshold (no return) → road of trials → facing the inner darkness → transformation paying a price → elixir → return improving the world. Theme: child becomes adult.
+- Usable but too rigid for frequent use. Academic criticism of Campbell: no sources, ignores counterexamples (Cinderella follows the journey and nobody comments).
+- Series nest circles: episode IV is a complete circle and the first act of a trilogy at once; Empire redoes the trials at larger scale; the true elixir is redeeming Vader. Separate signals: capital-P Plot (dying the Death Star) vs the real story (becoming a Jedi and redeeming his father).
+- Greek tragedy = regressive progress: a flaw highlighted repeatedly, refusal of the elixir, disaster (Sanderson's prediction for Name of the Wind 3).
 
 ## Yes-but / No-and
 
-- Para discovery writers, vindo de Hollywood: cadeia de incidentes escalando. Cada problema é respondido com "sim, MAS [complicação]" ou "não, E [complicação]" até o clímax. Eventos absurdos no fim soam naturais porque se chegou lá em passos pequenos.
-- Star Wars: precisa de um droide → droide errado → mensagem secreta → Obi-Wan → família morta → contrabandista picareta → Estrela da Morte.
-- Limitação: hiperescala sustenta mal 400 mil palavras; por isso thrillers vivem nos 80-100k.
+- For discovery writers, from Hollywood: a chain of escalating incidents. Each problem is answered with "yes, BUT [complication]" or "no, AND [complication]" until the climax. Absurd late events feel natural because you got there in small steps.
+- Star Wars: needs a droid → wrong droid → secret message → Obi-Wan → family dead → scruffy smuggler → Death Star.
+- Limitation: hyper-escalation survives ~400k words poorly; that is why thrillers live in the 80-100k range.
 
 ## Try/fail cycle
 
-- Antes de conseguir algo, o personagem deve falhar ao menos uma vez (idealmente 2-3), tentando as coisas MAIS inteligentes possíveis e executando bem.
-- Falha por falha pessoal OU por ser out-thunk (o vilão esperava a solução óbvia). A falha inteligente prova ao leitor que o problema é maior do que parece.
-- Star Wars: tentar ser Jedi → falha contra Vader (mão cortada) → então o sucesso. Sem essa falha, a trilogia é menor.
+- Before succeeding at something, the character should fail at least once (ideally 2-3), trying the SMARTEST possible things and executing them well.
+- Failure through personal flaw OR through being out-thunk (the villain expected the obvious solution). A smart failure proves to the reader that the problem is bigger than it looks.
+- Star Wars: try to be a Jedi → fail against Vader (hand cut) → then the success. Without that failure, the trilogy is smaller.
 
-## Pontos no mapa (método Robert Jordan)
+## Map points (Robert Jordan's method)
 
-- Road trip: sei que chego em Washington DC (clímax); escolho 3-5 paradas intermediárias (o momento icônico: espada na pedra que não é pedra).
-- Outline inteiro = ~6 bullets; entre as paradas, discovery writing.
-- Vantagem: foreshadow dos grandes momentos possível desde o início.
+- Road trip: I know I arrive in Washington DC (the climax); I choose 3-5 intermediate stops (the iconic moment: the sword in the stone that isn't a stone).
+- The whole outline = ~6 bullets; in between, discovery writing.
+- Advantage: foreshadowing the big moments becomes possible from the start.
 
-## Três atos + pergunta dramática
+## Three acts + the dramatic question
 
-- Na prática quatro atos (o midpoint divide o segundo).
-- Ato 1: status quo → inciting incident (a cascata: Leia manda os droides) → plot point 1 ("a vida nunca mais será a mesma") → perguntar a pergunta dramática ("Luke vai conseguir se tornar Jedi?"). Joe Russo a chama de ferramenta nº 1.
-- Ato 2: ação crescente ("perseguir na árvore jogando pedras"); tentativas pioram o problema porque faltam skill/conhecimento. Midpoint = o momento mais importante: grande twist OU grande escalada OU tornar tudo profundamente pessoal (Alderaan). Depois: All Is Lost, e o que se aprendeu no caminho vira a última cartada.
-- Ato 3: última chance, sem novas tentativas; clímax como "flecha apontada para explosão". Bíblia do método: Save the Cat.
+- Four acts in practice (the midpoint splits the second).
+- Act 1: status quo → inciting incident (the cascade: Leia sends the droids) → plot point 1 ("your life will never be the same") → ask the dramatic question ("will Luke become a Jedi?"). Joe Russo calls it tool #1.
+- Act 2: rising action ("chase someone up a tree and throw rocks"); attempts worsen the problem because skill/knowledge are missing. Midpoint = the most important moment: a big twist OR a big escalation OR making it deeply personal (Alderaan). Then: All Is Lost, and what was learned on the way becomes the last card.
+- Act 3: the last chance, no new attempts; a climax like "an arrow pointed at an explosion". The method's bible: Save the Cat.
 
-## Plot holes vs gorila na cabine telefônica
+## Plot holes vs the gorilla in the phone booth
 
-- Nenhuma história representa a vida real sem cortar cantos: TODA história tem "buracos" por essa definição. Alvo certo: evitar o elemento que expulsa a maioria dos leitores pedindo resposta que a história não dá.
-- "Hang a lantern on it": aponte o defeito pela boca de um personagem; o leitor relaxa ("o autor pensou nisso, será respondido").
-- Teste: maioria dos beta readers trava no mesmo ponto (as Águias de LOTR) → enderece. Alguém 3 anos depois pergunta algo respondível numa frase que ninguém questionou lendo → ignore.
+- No story represents real life without cutting corners: EVERY story has "holes" by that definition. The real target: avoid the element that kicks the majority of readers out with a question the story does not answer.
+- "Hang a lantern on it": point at the flaw through a character's mouth; the reader relaxes ("the author thought of this, it will be answered").
+- Test: if most beta readers trip at the same point (the Eagles in LOTR), address it. If someone three years later asks something a single sentence answers, ignore.
 
-## Falha × impedimento × desafio legítimo
+## Flaw × handicap × legitimate challenge
 
-1. Falha (flaw): problema de caráter que o personagem DEVE resolver; motor do arco.
-2. Impedimento (handicap): autoimposto, dificulta, e NÃO deve ser superado (Superman e o código moral; removê-lo mata o interesse).
-3. Desafio legítimo: problema externo que não precisa conserto, só contorno (perdeu um braço; aprenda esgrima assim).
+1. Flaw: a character problem the character MUST solve; the engine of the arc.
+2. Handicap: self-imposed, makes everything harder, and MUST NOT be overcome (Superman's moral code; removing it kills the interest).
+3. Legitimate challenge: an external problem that needs no fix, only navigation (he lost an arm; learn fencing this way).
 
-Confundir os três leva a decisões erradas de enredo (regenerar magicamente o braço resolve o desafio e mata o que tornava o personagem interessante).
+Mixing the three leads to wrong plot decisions (magically regrowing the arm solves the challenge and kills what made the character interesting).
 
-## Modelo por subgênero
+## Genre-model emulation
 
-- O exercício deliberado de modo chef: escolha um subgênero hiperespecífico (não "aventura", mas "esse heist exato"), consuma tudo que faz bem aquilo, extraia os pontos que funcionam, transplante a estrutura para outra mídia/estética/gênero.
-- Exemplo: underdog esportivo (Hoosiers, Miracle, Cool Runnings) = Ender's Game = a ponte-coroa em Way of Kings (time incompetente + coach que alinha todos para o impossível). Esqueleto usado numa fantasia épica.
-- Funciona para descobridores: assista muito, guarde o que ama, descarte o que não, conte com esse esqueleto.
+- The deliberate chef exercise: choose a hyper-specific subgenre (not "adventure", but "this exact heist"), consume everything that does it well, extract the beats that work, transplant the structure to another medium/esthetic/genre.
+- Example: underdog sports stories (Hoosiers, Miracle, Cool Runnings) = Ender's Game = the bridge-crew arc in Way of Kings (incompetent team + a coach who aligns everyone for the impossible). The skeleton used in epic fantasy.
+- Works for discovery writers: watch a lot, keep what you love, discard the rest, tell your story on that skeleton.
 
-## Curva de aprendizado
+## Learning curve
 
-- Para iniciantes: sentar e escrever consistentemente vem primeiro; segurar todas as teorias na cabeça paralisa. Conforme as regras viram instinto, adicione a camada seguinte (pergunta dramática, quebras de capítulo).
-- Estas estruturas servem para depois do rascunho, ou como diagnóstico quando algo dá errado.
+- For beginners: sitting down and writing consistently comes first; holding all the theories in your head paralyzes. As rules become instinct, add the next layer (the dramatic question, chapter breaks).
+- These structures serve after the draft, or as diagnosis when something goes wrong.
