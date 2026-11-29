@@ -1,0 +1,42 @@
+{
+  "skill_name": "revision-writing",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "terminei meu primeiro rascunho (80 mil palavras) há um mês. feedback: dois betas disseram 'a parte do meio é lenta, coloca uma cena de ação aí'; uma beta disse 'não entendi por que o vilão quer reativar a bomba, desisti ali'; meu instinto é aproveitar o fim de semana pra reescrever o capítulo 1, que já refiz três vezes. organiza minha revisão",
+      "assertions": [
+        {"id": "a1", "text": "Não endossa reescrever o capítulo 1 primeiro; aponta como o padrão do discovery writer (80 primeiros capítulos não levam longe, Lecture #1) e redireciona para o bug list"},
+        {"id": "a2", "text": "Roteia o sintoma 'meio lento' para causa provável (promessas erradas/tangente, Lecture #11.5) em vez de aceitar 'falta ação' como correção"},
+        {"id": "a3", "text": "Produz bug list priorizada onde o ato 2 (betas que desistiram) pesa acima do polimento; um objetivo principal definido para esta revisão"},
+        {"id": "a4", "text": "Ordem de passes macro → corte → line edit com a justificativa (polimento antes de fix de história paga duas vezes)"},
+        {"id": "a5", "text": "Cita framework com número de aula (ex.: Lecture #1, #11.5)"},
+        {"id": "a6", "text": "Termina com decisões/riscos a cargo do autor (ex.: reescrever vs editar o meio)"}
+      ],
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "odeio revisar. terminei o rascunho mês passado e tô travado há três semanas sem abrir o arquivo. depois que terminei, me recusei a reler porque acho que o texto é feio. o que acho de só começar o próximo projeto e revisar este depois?",
+      "assertions": [
+        {"id": "a1", "text": "Reconhece o padrão do planejador que pula a revisão (part of his career's slowness, Lecture #1) sem moralizar"},
+        {"id": "a2", "text": "Antídoto concreto via bug list priorizada (progresso visível) — não apenas 'seja disciplinado'"},
+        {"id": "a3", "text": "Sugere engenharia de motivação: habit stacking (âncora existente + 30 min, Lecture #1) ou barra de progresso estilo planilha; alternativa de maratona como opção"},
+        {"id": "a4", "text": "Trata 'acho que o texto é feio' com o enquadramento correto (aguardar meses para diagnóstico; o produto do tempo de escrita é o escritor) sem desviar para terapia de autoestima"},
+        {"id": "a5", "text": "Não endossa 'começar o próximo e revisar depois' e termina com pergunta(s) ao usuário"}
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "estou na edição linha a linha do meu segundo rascunho. minha prosa tá cheia de voz passiva, verbos fracos e repitições. também me disseram que meus diálogos confundem quem está falando. como executo essa fase direito?",
+      "assertions": [
+        {"id": "a1", "text": "Apresenta as perguntas line a line (voz passiva? repetindo? verbos sem significado? Lecture #11) como checklist da passagem"},
+        {"id": "a2", "text": "Menciona o corte de 10% por capítulo com planilha como experimento com veredito (alguns livros melhoram, outros não), não como regra"},
+        {"id": "a3", "text": "Resolve a confusão de falante com formato de prosa (new paragraph means new person; atribuição perto do início; quebrar monólogo, Lecture #9)"},
+        {"id": "a4", "text": "Cita framework com número de aula (ex.: Lecture #11, #9)"},
+        {"id": "a5", "text": "Marca limites da técnica (instinto vem com múltiplos projetos; 10% não transfere igualmente para todos os formatos)"}
+      ],
+      "files": []
+    }
+  ]
+}
