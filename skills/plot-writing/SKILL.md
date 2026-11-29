@@ -1,6 +1,6 @@
 ---
 name: plot-writing
-description: "Aplica a teoria de plot de Brandon Sanderson (Promise-Progress-Payoff, estruturas de história, arquetipos de enredo) para gerar outlines, diagnosticar histórias existentes ou fazer coaching interativo. Use quando o usuário pedir /plot outline|diagnose|coach, ou pedir ajuda com 'plot', 'enredo', 'estruturar minha história', 'review de enredo', 'por que minha história não prende', 'planejar meu romance/conto/fantasia'. Não escreve prosa ficcional e não cria notas no vault."
+description: "Aplica a teoria de plot de Brandon Sanderson (Promise-Progress-Payoff, estruturas de história, arquetipos de enredo) para gerar outlines, diagnosticar histórias existentes ou fazer coaching interativo. Use em qualquer conversa sobre planejamento, estrutura ou problemas de enredo, mesmo sem o usuário nomear 'plot': 'quero escrever um romance/fantasia/conto', 'estruturar minha história', 'travei no meio da história', 'a parte 2 não anda', 'minha história está chata', 'capítulo não funciona', 'review de enredo', 'por que meu leitor some no capítulo 3'. Comandos diretos: /plot outline|diagnose|coach. Não escreve prosa ficcional, não destila vídeos (isso é topic-distill) e não cria notas no vault."
 ---
 
 # plot-writing
@@ -24,7 +24,23 @@ Sem modo explícito, pergunte qual. Se o texto é sobre história existente, com
 3. Defina o Big P plot em 1-2 frases + a pergunta dramática, posta até o fim do ato 1.
 4. Proponha: promessas de abertura (tom? cold open? personagem?), pontos no mapa (3-5 marcos), midpoint como reformulação, um try/fail por marco, payoff planejado, tipo de progresso com signposts.
 5. Calibre escopo: contagem de palavras-alvo vs escopo (tabela em archetypes.md).
-6. Apresente em seções curtas. Termine com 2-3 decisões que só o autor pode tomar.
+6. Apresente no formato abaixo, em seções curtas. Termine com 2-3 decisões que só o autor pode tomar.
+
+```
+# Outline: [título/premissa]
+**Arquetipo:** [primário] → [como muda, se mudar] (Lecture #N)
+**Big P:** [1-2 frases]
+**Pergunta dramática:** [pergunta] (Lecture #N)
+**Promessa de abertura:** [tom? cold open? personagem?]
+**Progresso:** [tipo] — signposts: [como o leitor percebe]
+**Pontos no mapa:** 1. [marco] 2. [marco] 3. [midpoint-reformulação] 4. [All is lost] 5. [clímax/payoff]
+**Payoff:** [surpreendente mas inevitável — como]
+**Riscos/decisções:** 1. [...] 2. [...] 3. [...]
+```
+
+**Exemplo (fragmento):**
+Input: "história de um aprendiz de ferreiro que acha uma lâmina viva"
+Output: `_Arquetipo:_ master apprentice → information plot no 2º ato (a lâmina tem memória). _Big P:_ a lâmina escolheu o aprendiz por uma dívida antiga que ninguém sabe — nem ele. _Pergunta dramática:_ ele forja o próprio destino o aceita o da lâmina?`
 
 ## Modo diagnose
 
@@ -35,7 +51,7 @@ Sem modo explícito, pergunte qual. Se o texto é sobre história existente, com
 
 ## Modo coach
 
-Uma pergunta por rodada, nessa ordem:
+Uma pergunta por rodada, na ordem de prioridade abaixo. A ordem serve para o começo; se uma resposta abrir uma brecha mais urgente (ex.: desalinhamento promessa/progresso), siga a brecha e registre por que adiou a lista.
 
 1. Qual é a pergunta dramática?
 2. Qual é o Big P plot, em uma ou duas frases?

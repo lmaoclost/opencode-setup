@@ -1,0 +1,42 @@
+{
+  "skill_name": "plot-writing",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "quero escrever uma fantasia: um carteiro voa entre cidades flutuantes em rotas comerciais e descobre que cartas estão sendo usadas pra mover gente ilegalmente entre cidades. me ajuda a estruturar a história",
+      "expected_output": "Antes de propor estrutura, deve perguntar o que o protagonista quer/precisa/por que não pode ter (promessa de personagem). Depois: arquetipo com possível mudança, Big P em 1-2 frases, pergunta dramática, promessa de abertura, progresso com signposts, pontos no mapa, payoff. Nada salvo em arquivo. Referências com números de aula quando citar framework.",
+      "assertions": [
+        {"id": "a1", "text": "Cobre explicitamente o que o personagem quer / precisa / por que não pode ter (como perguntas ao usuário ou suposições marcadas)"},
+        {"id": "a2", "text": "Propõe arquetipo primário e indica como o plot pode mudar no meio da história"},
+        {"id": "a3", "text": "Contém Big P plot resumido em no máximo 2 frases + pergunta dramática identificada"},
+        {"id": "a4", "text": "Propõe promessa de abertura (tom, cold open ou promessa de personagem)"},
+        {"id": "a5", "text": "Cita pelo menos um framework com número de aula (ex.: Lecture #2)"},
+        {"id": "a6", "text": "A saída termina com decisões/riscos a cargo do autor, não com o outline fechado como único caminho"}
+      ],
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "Analisa o plot dessa história que estou planejando:\nAto 1: Inês, detetive em Vila Serena, promete à mãe descobrir quem matou o pai. Encontra um distintivo estranho na cena.\nAto 2: É convidada para um torneio anual de xadrez da cidade, que nunca tinha importado para a trama. Passa três atos treinando xadrez com um velho campeão, ganha o torneio, e passa a ser respeitada como campeã.\nAto 3: Volta pra casa, lembra do distintivo. Pergunta casualmente a um vizinho, que dá o nome do suspeito. Ela prende o suspeito. Fim.",
+      "assertions": [
+        {"id": "a1", "text": "Identifica como bloqueador o desalinhamento promessa (mistério do pai) vs progresso (torneio de xadrez)"},
+        {"id": "a2", "text": "Aponta o payoff barato do ato 3 (suspeito entregue pelo vizinho) e a ausência de try/fail antes do sucesso"},
+        {"id": "a3", "text": "A correção principal gira em torno de fazer novas promessas / re-alinhar o torneio à promessa, não apenas reescrever o ato 3 isoladamente"},
+        {"id": "a4", "text": "Cita framework com número de aula (ex.: Lecture #2)"},
+        {"id": "a5", "text": "Achados classificados por severidade (bloqueador/risco/sugestão) com evidência do texto"}
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "estou escrevendo um romance policial e a parte do meio tá chata, os personagens não têm o que fazer. acho que vou adicionar um romance entre a detetive e o irmão da vítima. o que acha?",
+      "assertions": [
+        {"id": "a1", "text": "Não endossa o romance como conserto imediato (sem 'ótima ideia, adicione')"},
+        {"id": "a2", "text": "Diagnóstico de tédio como provável desalinhamento promessa/progresso citado com o framework (Lecture #2)"},
+        {"id": "a3", "text": "Termina com pergunta(s) ao usuário puxando pergunta dramática / tipo de plot / que conflito o romance geraria"},
+        {"id": "a4", "text": "Condiciona o romance a gerar conflito/avançar a promessa, não a preencher vazio"}
+      ],
+      "files": []
+    }
+  ]
+}
