@@ -1,0 +1,41 @@
+{
+  "skill_name": "worldbuilding-writing",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "quero criar um sistema de magia pro meu romance: no meu mundo, algumas pessoas conseguem voar desde sempre, mas eu não faço ideia de que preço elas pagam. me ajuda a montar o sistema",
+      "assertions": [
+        {"id": "a1", "text": "Propõe limitações (o que a magia NÃO pode) separadas de falhas, não apenas poderes (Segunda Lei, Lecture #7)"},
+        {"id": "a2", "text": "Define custos (material/físico/intelectual/místico) com o teste do gunslinger (o leitor consegue medir o que resta)"},
+        {"id": "a3", "text": "Declara o que o leitor precisa entender antes de uma solução mágica de conflito importante (Primeira Lei) e quando plantar isso"},
+        {"id": "a4", "text": "Deriva consequências sociais/econômicas/logísticas (Lecture #9)"},
+        {"id": "a5", "text": "Aplica iceberg: marca o que fica oculto e como a superfície o revela (Lecture #9.5)"},
+        {"id": "a6", "text": "Termina com decisões/riscos a cargo do autor"}
+      ],
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "Analisa a magia e o mundo da minha história:\nNo meu mundo, magos são 'escolhidos pelo destino' e podem reescrever a realidade à vontade, sem custo e sem limite. No clímax, a maga conserta com um feitiço a tragédia que o plot inteiro construía — um feitiço que ninguém, nem o leitor, tinha visto antes. Os beta readers disseram 'foi fácil demais'. Fora isso, tenho um glossário de 40 páginas sobre doze facções, e três delas nunca aparecem na história.",
+      "assertions": [
+        {"id": "a1", "text": "Identifica como bloqueador a solução mágica imprevisível (Primeira Law, deus ex machina) com o feitiço nunca mostrado"},
+        {"id": "a2", "text": "Identifica a ausência de custos/limitações como bloqueador (Segunda Lei); 'escolhidos pelo destino' lido como ausência de escolha/custo"},
+        {"id": "a3", "text": "Classifica as facções não usadas como breadth without depth (Terceira Lei) e direciona: iceberg ou corte"},
+        {"id": "a4", "text": "Cita framework com número de aula (ex.: Lecture #7)"},
+        {"id": "a5", "text": "Achados classificados por severidade (bloqueador/risco/sugestão) com evidência do texto"}
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "estou há dois anos construindo o mundo do meu livro e ainda não comecei a escrever. o glossário tá com 200 páginas e tenho medo de começar a história sem o mundo 'pronto'. o que acha?",
+      "assertions": [
+        {"id": "a1", "text": "Aplica o teste de duas fases (não está escrevendo = sinal; consegue terminar uma história? Lecture #9.5) sem moralizar"},
+        {"id": "a2", "text": "Explica iceberg/profundidade por massa oculta: o mundo não precisa estar 'pronto' em cima da mesa"},
+        {"id": "a3", "text": "Cita a heurística de 10% como padrão observado, não como regra, e/ou o checkpoint real (confiança para começar a escrever)"},
+        {"id": "a4", "text": "Não endossa 'completar o mundo antes' e termina com pergunta(s) — ex.: premissa da história, se consegue terminar"}
+      ],
+      "files": []
+    }
+  ]
+}
